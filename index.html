@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ru" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#31121D">
+  <meta name="description" content="SILLAGE — демонстрационный проект нишевой парфюмерии. Интерактивная коллекция из 12 ароматов с авторским дизайном и плавными анимациями.">
+  <title>SILLAGE — Нишевая парфюмерия</title>
+  <link rel="canonical" href="https://dehtyareva-a.github.io/sillage/">
+  <meta property="og:title" content="SILLAGE — Нишевая парфюмерия">
+  <meta property="og:description" content="Интерактивная коллекция из 12 ароматов. Авторский веб-дизайн, плавные анимации и элегантная презентация парфюмерии. Демонстрационный проект.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dehtyareva-a.github.io/sillage/">
+  <meta property="og:site_name" content="SILLAGE">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://dehtyareva-a.github.io/sillage/assets/social/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Бордовый флакон VELOURS на бордовом фоне с надписями SILLAGE и VELOURS.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SILLAGE — Нишевая парфюмерия">
+  <meta name="twitter:description" content="Интерактивная коллекция из 12 ароматов. Авторский веб-дизайн, плавные анимации и элегантная презентация парфюмерии. Демонстрационный проект.">
+  <meta name="twitter:image" content="https://dehtyareva-a.github.io/sillage/assets/social/og-image.jpg">
+  <meta name="twitter:image:alt" content="Бордовый флакон VELOURS на бордовом фоне с надписями SILLAGE и VELOURS.">
+  <link rel="preload" as="image" href="assets/images/perfumes/optimized/velours.webp" fetchpriority="high">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <script>
+    // Готовая разметка видна без JS. Скрываем слои до первого кадра только при поддержке WAAPI.
+    if (typeof Element.prototype.animate === "function" &&
+        !matchMedia("(prefers-reduced-motion: reduce)").matches && !document.hidden) {
+      const root = document.documentElement;
+      root.dataset.intro = "pending";
+      setTimeout(() => {
+        if (root.dataset.intro === "pending") delete root.dataset.intro;
+      }, 1200);
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="showcase">
+    <header class="site-header" data-intro="header">
+      <div class="brand">
+        <span class="brand__name" lang="fr">SILLAGE</span>
+        <span class="brand__caption">Нишевая парфюмерия</span>
+      </div>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a class="site-nav__collection" href="#collection">Коллекция</a>
+      </nav>
+
+      <div class="site-actions">
+        <button id="open-favorites" type="button" aria-haspopup="dialog" aria-controls="shop-dialog" disabled>Избранное</button>
+        <button id="open-cart" type="button" aria-haspopup="dialog" aria-controls="shop-dialog" disabled>Корзина (<span id="cart-count">0</span>)</button>
+      </div>
+    </header>
+
+    <main class="collection" id="collection" aria-labelledby="fragrance-title">
+      <section class="fragrance" aria-labelledby="fragrance-title">
+        <p class="fragrance__index" data-intro="info"><span aria-hidden="true">Коллекция <span class="fragrance__index-divider">/</span> <span id="fragrance-number">04</span></span><span class="visually-hidden" id="fragrance-number-text">Коллекция, аромат 4 из 12</span></p>
+
+        <div class="fragrance__identity" data-intro="info">
+          <p class="fragrance__type">Парфюмерная вода</p>
+          <p class="fragrance__translation"><span class="fragrance__info-value">Бархат</span></p>
+        </div>
+
+        <!-- Заголовок и изображение — независимые слои одной композиции. -->
+        <h1 class="fragrance__title" data-intro="title" id="fragrance-title" lang="fr">Velours</h1>
+        <div class="fragrance__visual">
+          <div class="fragrance__shadow" data-intro="shadow" aria-hidden="true">
+            <div class="fragrance__shadow-float"></div>
+          </div>
+          <div class="fragrance__bottle-parallax">
+            <div class="fragrance__bottle-float">
+              <div class="fragrance__bottle-intro" data-intro="bottle">
+                <img class="fragrance__bottle" src="assets/images/perfumes/optimized/velours.webp" fetchpriority="high"
+                     width="1200" height="1600" alt="Бордовый флакон парфюмерной воды Velours">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="fragrance__description" data-intro="info">Глубокий аромат,<br> который остаётся в памяти<br> дольше слов.</p>
+
+        <dl class="fragrance__notes" data-intro="info" aria-label="Парфюмерные ноты">
+          <div>
+            <dt>Верхние ноты</dt>
+            <dd><span class="fragrance__info-value">Вишня</span></dd>
+          </div>
+          <div>
+            <dt>Ноты сердца</dt>
+            <dd><span class="fragrance__info-value">Роза</span></dd>
+          </div>
+          <div>
+            <dt>Базовые ноты</dt>
+            <dd><span class="fragrance__info-value">Пачули</span></dd>
+          </div>
+        </dl>
+
+        <div class="fragrance__purchase" data-intro="info">
+          <p class="fragrance__volume">50 мл</p>
+          <p class="fragrance__price">8&nbsp;900&nbsp;₽</p>
+        </div>
+      </section>
+
+      <!-- Начальные миниатюры видны сразу. После загрузки скрипт строит список из данных. -->
+      <section class="selector" data-intro="footer" aria-label="Селектор ароматов">
+        <button class="selector__arrow" id="perfume-prev" type="button" aria-label="Предыдущий аромат" disabled>
+          <span class="arrow arrow--left" aria-hidden="true"></span>
+        </button>
+
+        <div class="selector__viewport">
+          <ul class="selector__list" role="list">
+            <li class="selector__item">
+              <img src="assets/images/perfumes/thumbnails/blanche.webp" width="240" height="320" alt="">
+              <span lang="fr">Blanche</span>
+            </li>
+            <li class="selector__item">
+              <img src="assets/images/perfumes/thumbnails/santal.webp" width="240" height="320" alt="">
+              <span lang="fr">Santal</span>
+            </li>
+            <li class="selector__item">
+              <img src="assets/images/perfumes/thumbnails/noir.webp" width="240" height="320" alt="">
+              <span lang="fr">Noir</span>
+            </li>
+            <li class="selector__item" aria-current="true">
+              <img src="assets/images/perfumes/thumbnails/velours.webp" width="240" height="320" alt="">
+              <span lang="fr">Velours</span>
+            </li>
+            <li class="selector__item">
+              <img src="assets/images/perfumes/thumbnails/rosee.webp" width="240" height="320" alt="">
+              <span lang="fr">Rosée</span>
+            </li>
+            <li class="selector__item">
+              <img src="assets/images/perfumes/thumbnails/ambre.webp" width="240" height="320" alt="">
+              <span lang="fr">Ambre</span>
+            </li>
+            <li class="selector__item">
+              <img src="assets/images/perfumes/thumbnails/brume.webp" width="240" height="320" alt="">
+              <span lang="fr">Brume</span>
+            </li>
+          </ul>
+        </div>
+
+        <button class="selector__arrow" id="perfume-next" type="button" aria-label="Следующий аромат" disabled>
+          <span class="arrow" aria-hidden="true"></span>
+        </button>
+      </section>
+
+      <template id="perfume-thumbnail">
+        <li class="selector__item">
+          <button class="selector__pick" type="button">
+            <img width="240" height="320" alt="">
+            <span lang="fr"></span>
+          </button>
+        </li>
+      </template>
+      <p class="visually-hidden" id="perfume-status" role="status"></p>
+    </main>
+
+    <footer class="site-footer" data-intro="footer">
+      <div class="site-footer__status">
+        <p class="site-footer__count"><span aria-hidden="true"><span id="footer-number">04</span> <span class="site-footer__total">/ <span id="perfume-total">12</span></span></span><span class="visually-hidden" id="footer-number-text">Аромат 4 из 12</span></p>
+        <button class="site-footer__autoplay" type="button" aria-label="Запустить автопоказ и парение" hidden>
+          <span class="autoplay-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+      <p class="site-footer__hint">
+        <span class="site-footer__hint-wheel">Прокрутите, чтобы выбрать аромат</span>
+        <span class="site-footer__hint-swipe">Листайте влево или вправо</span>
+        <span class="arrow arrow--down" aria-hidden="true"></span>
+      </p>
+      <div class="site-footer__cart-slot">
+        <button class="shop-heart" id="toggle-favorite" type="button" aria-label="Избранное — VELOURS" aria-pressed="false" disabled>
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 20.5 4.1 12.8C-.2 8.6 5.7 2.4 10 6.7l2 2 2-2c4.3-4.3 10.2 1.9 5.9 6.1Z" />
+          </svg>
+        </button>
+        <button class="site-footer__cart" id="add-to-cart" type="button" disabled>
+          В корзину <span class="arrow" aria-hidden="true"></span>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <p class="visually-hidden" id="shop-status" role="status" aria-atomic="true"></p>
+
+  <dialog class="shop-dialog" id="shop-dialog" aria-labelledby="shop-title">
+    <div class="shop-dialog__shade" aria-hidden="true"></div>
+    <div class="shop-panel">
+      <header class="shop-panel__header">
+        <div>
+          <h2 id="shop-title">Корзина</h2>
+          <p class="shop-panel__count" id="shop-count"></p>
+        </div>
+        <button class="shop-panel__close" type="button" aria-label="Закрыть панель" autofocus>
+          <span aria-hidden="true">×</span>
+        </button>
+      </header>
+
+      <div class="shop-panel__scroll" role="region" aria-label="Список ароматов" tabindex="0">
+        <div class="shop-panel__empty" hidden>
+          <p id="shop-empty-text"></p>
+          <button class="shop-panel__link" type="button" data-shop-close>Продолжить выбор</button>
+        </div>
+        <ul class="shop-panel__list" role="list"></ul>
+      </div>
+
+      <footer class="shop-panel__footer" hidden>
+        <p class="shop-panel__total"><span>Итого</span><strong id="shop-total">0 ₽</strong></p>
+        <button class="shop-panel__checkout" type="button">Оформить заказ</button>
+        <p class="shop-panel__message" role="status"></p>
+      </footer>
+      <p class="visually-hidden" id="shop-panel-status" role="status" aria-atomic="true"></p>
+    </div>
+  </dialog>
+
+  <template id="shop-item">
+    <li class="shop-item">
+      <img class="shop-item__image" width="240" height="320" alt="">
+      <div class="shop-item__details">
+        <p class="shop-item__name" lang="fr"></p>
+        <p class="shop-item__translation"></p>
+        <p class="shop-item__unit"></p>
+        <div class="shop-item__actions">
+          <div class="shop-item__quantity">
+            <button type="button" data-shop-action="decrease">−</button>
+            <span class="shop-item__value"></span>
+            <button type="button" data-shop-action="increase">+</button>
+          </div>
+          <button class="shop-panel__link shop-item__add" type="button" data-shop-action="add">В корзину</button>
+          <button class="shop-panel__link shop-item__remove" type="button" data-shop-action="remove">Удалить</button>
+        </div>
+      </div>
+      <strong class="shop-item__subtotal"></strong>
+    </li>
+  </template>
+</body>
+</html>
